@@ -88,6 +88,8 @@ Simulate how real Applicant Tracking Systems (ATS) scan, filter, and score your 
 ## 🙏 Credits
 - Built by Harshal-Bsys27
 - Inspired by real-world ATS and resume optimization tools
+- Test contribution for GitHub achievement
+
 
 ---
 
